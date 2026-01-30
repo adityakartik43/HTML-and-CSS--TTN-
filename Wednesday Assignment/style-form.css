@@ -1,0 +1,133 @@
+* {
+   padding: 0px;
+   margin: 0px;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+nav {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 15px 80px 15px;
+   color: green;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   font-size: 25px;
+   border-bottom: 1px solid gray;
+
+
+}
+
+
+.nav-div span a{
+   padding: 0px 25px 0px;
+   font-size: 15px;
+   color: green;
+   text-decoration: none;
+}
+
+
+.main-form-div {
+   background-color: gray;
+   color: white;
+   padding-top: 20px;
+   margin: 3% 30% 3%;
+   border-radius: 5px;
+   border: 1px solid black;
+}
+
+
+h2 {
+   margin: 15px;
+   align-self: self-start;
+}
+
+
+form {
+   background-color: white;
+   color: black;
+   display: flex;
+   flex-direction: column;
+   align-items: right;
+   justify-content: center;
+   margin: 20px 0px 0px;
+   padding: 2px 20px;
+   border-end-end-radius: 5px;
+   border-end-start-radius: 5px;
+}
+
+
+input {
+   border: 1px solid gray;
+   border-radius: 3px;
+   padding: 4px;
+}
+
+
+label {
+   margin-top: 8px;
+}
+
+
+#input-btn {
+   background-color: rgb(0, 208, 156);
+   float: right;
+   padding: 8px 12px 8px;
+   color: white;
+   font-weight: bold;
+   margin: 2% 0% 2%;
+}
+
+
+select {
+   background-color: rgb(0, 208, 156);
+   color: white;
+   padding: 5px;
+   border: 1px solid gray;
+   border-radius: 3px;
+   font-weight: bold;
+}
+
+
+.lic-div {
+   display: flex;
+   justify-content: space-around;
+}
+
+
+.file-upload {
+ display: flex;
+ padding: 10px 20px;
+ background-color: #4CAF50;
+ color: white;
+ border-radius: 6px;
+ cursor: pointer;
+}
+
+
+
+
+.file-input {
+ width: 98%;
+ font-size: 14px;
+ border: 1px solid #cfd4d9;
+ border-radius: 6px;
+ padding: 4px;
+}
+
+
+.file-input::file-selector-button {
+ background-color: #c7ccd1;
+ border: none;
+ padding: 8px 16px;
+ border-radius: 0 4px 4px 0;
+ color: #333;
+ font-size: 14px;
+ cursor: pointer;
+ float: right;
+}
+
+
+#input-btn:hover {
+   background-color: red;
+}

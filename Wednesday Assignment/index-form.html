@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TTN Assignment 2</title>
+    <link rel="stylesheet" href="./style-form.css" />
+  </head>
+  <body>
+    <nav>
+      TO THE NEW
+      <div class="nav-div">
+        <span><a href="#">Home</a></span
+        ><span><a href="#">Quick Help</a></span>
+      </div>
+    </nav>
+
+    <div class="main-form-div">
+      <h2>Bug Report</h2>
+      <form>
+        <label>Title: *</label>
+        <input type="text" required />
+
+        <label>Description: *</label>
+        <textarea id="text-area"></textarea>
+
+        <label>Operating system:</label>
+        <select>
+          <option value="windows-xp">Windows XP</option>
+          <option value="windows-10">Windows 10</option>
+          <option value="windows-8.1">Windows 8.1</option>
+        </select>
+
+        <label>Product:</label>
+        <select>
+          <option value="formoid">Formoid</option>
+          <option value="application-x">Application X</option>
+          <option value="application-a">Application A</option>
+        </select>
+
+        <label>Version: *</label>
+        <div>
+          <input type="text" required />
+        </div>
+
+        <label>License: </label>
+        <div class="lic-div">
+          <div>
+            <input type="radio" />
+            <label>Free</label>
+          </div>
+          <div>
+            <input type="radio" />
+            <label>Business</label>
+          </div>
+        </div>
+
+        <label>Severity:</label>
+        <select>
+          <option value="critical">Critical</option>
+          <option value="non-critical">Non Critical</option>
+          <option value="ignore">Ignore</option>
+        </select>
+
+        <label>Attachments:</label>
+        <input type="file" class="file-input" />
+        <div class="send-div-area">
+          <input type="button" id="input-btn" value="Send" />
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
